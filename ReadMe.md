@@ -1,15 +1,15 @@
-<h1><center>Rana Rizwan GHani</center></h1>
-<h3>Lead Odoo Developer | ERP Technical Lead | Python Developer</h3>
+<h1 align="center">Rana Rizwan Ghani</h1>
+<h3 align="center">Lead Odoo Developer | ERP Technical Lead | Python Developer</h3>
 <hr/>
 <h4>Transforming Businesses with Expert Odoo Solutions</h4>
 <hr/>
 <ul>
 	<li>Full-Cycle ERP Implementations</li>
 	<li>Custom Module Development API Integrations</li>
-	<li>Specializing in Odoo Versions 8 – 19 with 100+ Successfull Deployments</li>
+	<li>Specializing in Odoo Versions 8 – 20 with 100+ Successfull Deployments</li>
 <ul>
 <hr/>
-
+<br/>
 # 💫 About Me:
 🔭 I’m currently working on building and customizing ERP solutions using Odoo, Python, and PostgreSQL, including complex business workflows and system integrations.<br>👯 I’m looking to collaborate on open-source Odoo projects, ERP solutions, SaaS platforms, and Python-based applications.<br>🤝 I’m looking for help with: Exploring scalable SaaS architectures, AI-powered ERP solutions, cloud infrastructure, and advanced system optimization.<br>🌱 I’m currently learning: AI integration, intelligent automation, modern Python technologies, and scalable cloud-based application development.<br>💬 Ask me about: Odoo ERP (v8–v19), Python, PostgreSQL, Odoo customization, module development, version migrations, API integrations, accounting workflows, and ERP architecture.<br>⚡ Fun fact: I enjoy turning complex business requirements into simple, efficient, and scalable ERP solutions.
 
